@@ -21,14 +21,15 @@ Ihren Standort.
 
 ## Abhängigkeiten
 
-Beide Git-Submodule einrichten:
-
-* `_inc/modules/leaflet` — dieses Modul (Vorlagen, Einstellungen)
+* `_inc/modules/leaflet` — dieses Modul (Vorlagen, Einstellungen), als
+  Git-Submodul eingebunden. Nach dem Klonen im Projektroot `git submodule
+  update --init` ausführen (oder mit `--recursive` klonen).
 * `www/_behaviour/leaflet` — Leaflet-CSS und -JavaScript unter
-  `/_behaviour/leaflet/`
+  `/_behaviour/leaflet/`. Auf dem Entwicklungsserver über die Wartungsseite
+  installieren, Bereich „JavaScript Libraries“.
 
-Nach dem Klonen im Projektroot `git submodule update --init` ausführen (oder
-mit `--recursive` klonen).
+Welche Versionen von Leaflet und Leaflet.markercluster kompatibel und getestet
+sind, steht in `configuration/libraries.cfg`.
 
 Optionale Plugins (Marker-Cluster, Vollbild) benötigen weitere Bibliotheken
 unter `www/_behaviour/` und die passenden Einstellungen in
@@ -115,7 +116,7 @@ Breite, Raster und Abstände an Ihr Theme anpassen.
 
 ## Checkliste
 
-1. Submodule `leaflet` (Modul + Behaviour) initialisiert
+1. Submodul `leaflet` (Modul) initialisiert, Leaflet-Bibliothek installiert
 2. Mapbox-Einstellungen gesetzt
 3. Breiten- und Längengrad für die Standortkarte gesetzt
 4. `leaflet-head` im Seiten-`head`

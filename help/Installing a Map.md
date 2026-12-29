@@ -21,14 +21,15 @@ marker for your address.
 
 ## Dependencies
 
-Install both Git submodules:
-
-* `_inc/modules/leaflet` — this module (templates, settings)
+* `_inc/modules/leaflet` — this module (templates, settings), installed as Git
+  submodule. After cloning, run `git submodule update --init` in the project
+  root (or clone with `--recursive`).
 * `www/_behaviour/leaflet` — Leaflet CSS and JavaScript under
-  `/_behaviour/leaflet/`
+  `/_behaviour/leaflet/`. Install it on your development server on the
+  maintenance page, under “JavaScript Libraries”.
 
-After cloning, run `git submodule update --init` in the project root (or
-clone with `--recursive`).
+The compatible and tested versions of Leaflet and Leaflet.markercluster are
+defined in `configuration/libraries.cfg`.
 
 Optional plugins (marker clustering, fullscreen) need extra libraries under
 `www/_behaviour/` and the matching settings in `configuration/settings.cfg`
@@ -114,7 +115,7 @@ Adjust layout (width, grid placement, margins) to match your theme.
 
 ## Checklist
 
-1. Submodules `leaflet` (module + behaviour) initialised
+1. Submodule `leaflet` (module) initialised, Leaflet library installed
 2. Mapbox settings configured
 3. Location map latitude and longitude configured
 4. `leaflet-head` in page `head`
