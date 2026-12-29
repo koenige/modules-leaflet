@@ -28,8 +28,8 @@ marker for your address.
   `/_behaviour/leaflet/`. Install it on your development server on the
   maintenance page, under “JavaScript Libraries”.
 
-The compatible and tested versions of Leaflet and Leaflet.markercluster are
-defined in `configuration/libraries.cfg`.
+The compatible and tested versions of Leaflet, Leaflet.markercluster and
+Leaflet.fullscreen are defined in `configuration/libraries.cfg`.
 
 Optional plugins (marker clustering, fullscreen) need extra libraries under
 `www/_behaviour/` and the matching settings in `configuration/settings.cfg`

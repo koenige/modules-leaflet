@@ -17,3 +17,4 @@
 #
 2026-12-29-1	filename	_behaviour/leaflet/.git	remove Git submodule with `git rm`, install library on maintenance page `?libraries`; set `leaflet_dist_path` to `/dist`, switch together with `leaflet-markercluster`
 2026-12-29-2	filename	_behaviour/leaflet-markercluster/.git	remove Git submodule with `git rm`, install library on maintenance page `?libraries`; set `leaflet_dist_path` to `/dist`, switch together with `leaflet`
+2026-12-29-3	filename	_behaviour/leaflet.fullscreen/.git	remove Git submodule with `git rm`, install library on maintenance page `?libraries`

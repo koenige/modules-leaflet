@@ -28,8 +28,8 @@ Ihren Standort.
   `/_behaviour/leaflet/`. Auf dem Entwicklungsserver über die Wartungsseite
   installieren, Bereich „JavaScript Libraries“.
 
-Welche Versionen von Leaflet und Leaflet.markercluster kompatibel und getestet
-sind, steht in `configuration/libraries.cfg`.
+Welche Versionen von Leaflet, Leaflet.markercluster und Leaflet.fullscreen
+kompatibel und getestet sind, steht in `configuration/libraries.cfg`.
 
 Optionale Plugins (Marker-Cluster, Vollbild) benötigen weitere Bibliotheken
 unter `www/_behaviour/` und die passenden Einstellungen in
