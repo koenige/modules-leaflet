@@ -45,8 +45,14 @@ Configure these settings (site or module configuration):
 | `mapbox_access_token` | Public token (`pk.…`) |
 | `mapbox_user` | Mapbox account user name |
 | `mapbox_style` | Style ID used in `styles/v1/{user}/{style}` |
+| `mapbox_styles` | List of styles for maps with a layer switcher: title = style ID |
 
 The template `leaflet-tiles-mapbox` builds the tile layer from these values.
+
+For maps with several styles, include the template `leaflet-layers-mapbox`
+instead and pass `mapbox_styles` from `mf_leaflet_mapbox_styles()` to your
+template. It defines `baseMaps` for `L.control.layers()` and `tiles`, the first
+style.
 
 ## Location map settings
 

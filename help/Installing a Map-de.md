@@ -45,8 +45,14 @@ einen Kartenstil an. Diese Einstellungen konfigurieren (Website oder Modul):
 | `mapbox_access_token` | Öffentliches Token (`pk.…`) |
 | `mapbox_user` | Mapbox-Benutzername |
 | `mapbox_style` | Stil-ID für `styles/v1/{user}/{style}` |
+| `mapbox_styles` | Liste von Stilen für Karten mit Ebenenauswahl: Titel = Stil-ID |
 
 Die Vorlage `leaflet-tiles-mapbox` erzeugt daraus die Kachelebene.
+
+Für Karten mit mehreren Stilen stattdessen die Vorlage `leaflet-layers-mapbox`
+mit `include` einbinden und `mapbox_styles` aus `mf_leaflet_mapbox_styles()` an
+die eigene Vorlage übergeben. Sie definiert `baseMaps` für `L.control.layers()`
+und `tiles`, den ersten Stil.
 
 ## Einstellungen für die Standortkarte
 

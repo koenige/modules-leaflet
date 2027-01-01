@@ -1,0 +1,22 @@
+# leaflet module
+# JS template for several leaflet tile layers via MapBox
+# needs mapbox_styles from mf_leaflet_mapbox_styles(), therefore use with
+# `include`, not with `template`
+#
+# Part of »Zugzwang Project«
+# https://www.zugzwang.org/modules/leaflet
+#
+# @author Gustaf Mossakowski <gustaf@koenige.org>
+# @copyright Copyright © 2018, 2020, 2024-2026 Gustaf Mossakowski
+# @license http://opensource.org/licenses/lgpl-3.0.html LGPL-3.0
+#
+	var baseMaps = {
+%%% loop mapbox_styles %%%
+		"%%% item title format=js_escape %%%": L.tileLayer('https://api.mapbox.com/styles/v1/%%% setting mapbox_user %%%/%%% item style %%%/tiles/512/{z}/{x}/{y}?access_token=%%% setting mapbox_access_token %%%', {
+			maxZoom: 18, minZoom: 1, tileSize: 512, zoomOffset: -1,
+			attribution: 'Map data &copy; <a href="https://openstreetmap.org">OpenStreetMap</a> contributors, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC-BY-SA</a>, Imagery © <a href="https://mapbox.com">Mapbox</a>'
+		})%%% loopposition first|middle "," %%%
+%%% loop end %%%
+	};
+	// first style is shown by default
+	var tiles = baseMaps[Object.keys(baseMaps)[0]];

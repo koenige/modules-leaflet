@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zugzwang Project -- leaflet module\n"
-"POT-Creation-Date: 2027-01-01 10:18+0000\n"
+"POT-Creation-Date: 2027-01-01 18:22+0000\n"
 "PO-Revision-Date: \n"
 "Language-Team: \n"
 "Language: en\n"
@@ -73,5 +73,9 @@ msgid "Mapbox style ID (used in styles/v1/{user}/{style})"
 msgstr ""
 
 #: configuration/settings.cfg:79
+msgid "Mapbox map styles: key = title shown on map, value = style ID from mapbox.com"
+msgstr ""
+
+#: configuration/settings.cfg:83
 msgid "Mapbox account username (Studio user)"
 msgstr ""
