@@ -5,11 +5,11 @@
 # https://www.zugzwang.org/modules/leaflet
 #
 # @author Gustaf Mossakowski <gustaf@koenige.org>
-# @copyright Copyright © 2018, 2020, 2024 Gustaf Mossakowski
+# @copyright Copyright © 2018, 2020, 2024, 2026 Gustaf Mossakowski
 # @license http://opensource.org/licenses/lgpl-3.0.html LGPL-3.0
 #
-	<link rel="stylesheet" href="%%% setting behaviour_path %%%/leaflet%%% setting leaflet_dist_path %%%/leaflet.css">
+	<link rel="stylesheet" href="%%% setting behaviour_path %%%/leaflet/dist/leaflet.css">
 %%% if setting leaflet_markercluster %%%
-	<link rel="stylesheet" href="%%% setting behaviour_path %%%/leaflet-markercluster%%% setting leaflet_dist_path %%%/MarkerCluster.css">
-	<link rel="stylesheet" href="%%% setting behaviour_path %%%/leaflet-markercluster%%% setting leaflet_dist_path %%%/MarkerCluster.Default.css">
+	<link rel="stylesheet" href="%%% setting behaviour_path %%%/leaflet-markercluster/dist/MarkerCluster.css">
+	<link rel="stylesheet" href="%%% setting behaviour_path %%%/leaflet-markercluster/dist/MarkerCluster.Default.css">
 %%% endif %%%

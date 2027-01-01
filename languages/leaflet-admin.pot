@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Zugzwang Project -- leaflet module\n"
-"POT-Creation-Date: 2026-09-22 04:49+0000\n"
+"POT-Creation-Date: 2027-01-01 10:18+0000\n"
 "PO-Revision-Date: \n"
 "Language-Team: \n"
 "Language: en\n"
@@ -25,57 +25,53 @@ msgid "Embed interactive maps using the Leaflet JavaScript library"
 msgstr ""
 
 #: configuration/settings.cfg:20
-msgid "Relative path to Leaflet (and plugin) dist CSS/JS under behaviour_path"
-msgstr ""
-
-#: configuration/settings.cfg:27
 msgid "Enable Leaflet.fullscreen plugin (fullscreen control)"
 msgstr ""
 
-#: configuration/settings.cfg:31
+#: configuration/settings.cfg:24
 msgid "Center latitude for the location map"
 msgstr ""
 
-#: configuration/settings.cfg:36
+#: configuration/settings.cfg:29
 msgid "Center longitude for the location map"
 msgstr ""
 
-#: configuration/settings.cfg:41
+#: configuration/settings.cfg:34
 msgid "Accessible marker title for the location map"
 msgstr ""
 
-#: configuration/settings.cfg:45
+#: configuration/settings.cfg:38
 msgid "Popup text for the location map marker"
 msgstr ""
 
-#: configuration/settings.cfg:49
+#: configuration/settings.cfg:42
 msgid "Initial zoom level for the location map"
 msgstr ""
 
-#: configuration/settings.cfg:54
+#: configuration/settings.cfg:47
 msgid "Enable Leaflet.markercluster plugin (cluster markers on maps)"
 msgstr ""
 
-#: configuration/settings.cfg:58
+#: configuration/settings.cfg:51
 msgid "Center latitude for the participants map"
 msgstr ""
 
-#: configuration/settings.cfg:63
+#: configuration/settings.cfg:56
 msgid "Center longitude for the participants map"
 msgstr ""
 
-#: configuration/settings.cfg:68
+#: configuration/settings.cfg:61
 msgid "Initial zoom level for the participants map"
 msgstr ""
 
-#: configuration/settings.cfg:75
+#: configuration/settings.cfg:68
 msgid "Mapbox access token"
 msgstr ""
 
-#: configuration/settings.cfg:80
+#: configuration/settings.cfg:73
 msgid "Mapbox style ID (used in styles/v1/{user}/{style})"
 msgstr ""
 
-#: configuration/settings.cfg:86
+#: configuration/settings.cfg:79
 msgid "Mapbox account username (Studio user)"
 msgstr ""
